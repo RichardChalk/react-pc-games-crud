@@ -1,0 +1,39 @@
+{
+  "games": [
+    {
+      "id": "1",
+      "title": "Minecraft",
+      "genre": "Sandbox",
+      "price": 249,
+      "inStock": true
+    },
+    {
+      "id": "2",
+      "title": "Cyberpunk 2077",
+      "genre": "RPG",
+      "price": 599,
+      "inStock": false
+    },
+    {
+      "id": "3",
+      "title": "Counter-Strike 2",
+      "genre": "FPS",
+      "price": 0,
+      "inStock": true
+    },
+    {
+      "id": "4",
+      "title": "Baldur's Gate 3",
+      "genre": "RPG",
+      "price": 699,
+      "inStock": true
+    },
+    {
+      "id": "5",
+      "title": "The Sims 4",
+      "genre": "Simulation",
+      "price": 0,
+      "inStock": false
+    }
+  ]
+}
